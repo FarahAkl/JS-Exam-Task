@@ -1,0 +1,124 @@
+{
+  "questions": [
+    {
+      "question": "Which keyword is used to declare a variable that cannot be reassigned?",
+      "options": ["var", "let", "const", "static"],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "question": "What is the output of typeof null?",
+      "options": ["null", "object", "undefined", "number"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "Which method converts a JSON string into a JavaScript object?",
+      "options": [
+        "JSON.stringify()",
+        "JSON.parse()",
+        "JSON.convert()",
+        "JSON.object()"
+      ],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "Which array method adds an element to the end of an array?",
+      "options": ["pop()", "shift()", "unshift()", "push()"],
+      "correctOption": 3,
+      "points": 10
+    },
+    {
+      "question": "What does the === operator check?",
+      "options": [
+        "Value only",
+        "Type only",
+        "Value and type",
+        "Reference only"
+      ],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "question": "Which method creates a new array by transforming every element?",
+      "options": ["filter()", "map()", "forEach()", "find()"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "What is the output of Boolean('false')?",
+      "options": ["false", "true", "undefined", "null"],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "question": "What is the result of [1, 2, 3].filter(num => num > 1)?",
+      "options": ["[1]", "[2]", "[2, 3]", "[1, 2, 3]"],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "question": "Which statement is used to handle errors in JavaScript?",
+      "options": ["if...else", "try...catch", "for...of", "switch...case"],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "question": "What does the spread operator (...) do when used with an array?",
+      "options": [
+        "Deletes array elements",
+        "Sorts the array",
+        "Expands iterable elements",
+        "Converts the array into a string"
+      ],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "question": "What is a Promise in JavaScript?",
+      "options": [
+        "A function that runs synchronously",
+        "An object representing the eventual completion or failure of an asynchronous operation",
+        "A method for declaring variables",
+        "A loop that waits for a condition"
+      ],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "question": "Which method returns a new array containing only elements that pass a condition?",
+      "options": ["map()", "reduce()", "filter()", "join()"],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "question": "What will console.log(2 + '2') output?",
+      "options": ["4", "22", "NaN", "Error"],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "question": "What is the main difference between let and var?",
+      "options": [
+        "let is block-scoped, while var is function-scoped",
+        "var is block-scoped, while let is function-scoped",
+        "let cannot store strings",
+        "There is no difference"
+      ],
+      "correctOption": 0,
+      "points": 30
+    },
+    {
+      "question": "What does the async keyword do when declared before a function?",
+      "options": [
+        "Makes the function execute immediately",
+        "Makes the function return a Promise",
+        "Prevents the function from returning a value",
+        "Turns the function into a callback"
+      ],
+      "correctOption": 1,
+      "points": 30
+    }
+  ]
+}

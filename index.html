@@ -1,0 +1,42 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+    
+    <title>Exam System</title>
+  </head>
+  
+  <body>
+    <div class="exam-container">
+
+      <div class="exam-header">
+        <h1>JavaScript Exam</h1>
+        <div id="counter">Question 1 / 15</div>
+        <div id="timer">20:00</div>
+      </div>
+      
+      <section id="question-container">
+        <h2 id="question"></h2>
+        <ul id="options"></ul>
+      </section>
+
+      <div class="exam-controls">
+        <button id="prevBtn" disabled>Previous</button>
+        <button id="nextBtn">Next</button>
+        <button id="submitBtn">Submit Exam</button>
+      </div>
+
+      <section id="result-container" hidden>
+        <h2>Exam Result</h2>
+        <p id="score"></p>
+        <p id="percentage"></p>
+      </section>
+
+    </div>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
